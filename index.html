@@ -1754,7 +1754,7 @@
             btn.disabled = true;
             result.innerHTML = '';
             try {
-                const res = await fetch('http://161.97.150.54:5000/api/start-trial', {
+                const res = await fetch('https://socialadvertiser-server.duckdns.org/api/start-trial', {
                     method: 'POST', headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({ name, email })
                 });
@@ -1800,7 +1800,7 @@
             btn.textContent = 'Sending...'; btn.disabled = true;
             success.style.display = 'none'; errBox.style.display = 'none';
             try {
-                const res = await fetch('http://161.97.150.54:5000/api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name, email, message }) });
+                const res = await fetch('https://socialadvertiser-server.duckdns.org/api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name, email, message }) });
                 const data = await res.json();
                 if (data.success) { success.style.display = 'block'; this.reset(); }
                 else { errBox.style.display = 'block'; }
