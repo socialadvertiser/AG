@@ -1019,6 +1019,7 @@
             .step-dot {
                 display: none;
             }
+            .screenshots-grid { grid-template-columns: 1fr !important; }
         }
     </style>
 </head>
@@ -1238,7 +1239,7 @@
     <h2 class="section-title reveal" style="text-align:center;margin-bottom:60px;">Real software.<br><em>Real results.</em></h2>
 
     <!-- Row 1: Dashboard + Login -->
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:30px;max-width:1100px;margin:0 auto 50px auto;">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px;max-width:1100px;margin:0 auto 50px auto;">
         <div class="reveal" style="text-align:center;">
             <img src="screenshots/01-dashboard.png" alt="Social Advertiser Main Dashboard" style="width:100%;border-radius:12px;border:1px solid rgba(201,168,76,0.25);box-shadow:0 8px 40px rgba(0,0,0,0.4);">
             <p style="margin-top:14px;font-size:13px;color:var(--text-muted);">Main Dashboard — Campaigns, Platforms & Auto Pilot</p>
@@ -1250,7 +1251,7 @@
     </div>
 
     <!-- Row 2: AI Generate + Schedule -->
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:30px;max-width:1100px;margin:0 auto 50px auto;">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px;max-width:1100px;margin:0 auto 50px auto;">
         <div class="reveal" style="text-align:center;">
             <img src="screenshots/03-ai-generate.png" alt="AI Content Generation" style="width:100%;border-radius:12px;border:1px solid rgba(201,168,76,0.25);box-shadow:0 8px 40px rgba(0,0,0,0.4);">
             <p style="margin-top:14px;font-size:13px;color:var(--text-muted);">AI Content Factory — Generate Images & Videos from a Prompt</p>
@@ -1262,7 +1263,7 @@
     </div>
 
     <!-- Row 3: Solo Pilot + Multi Auto Pilot -->
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:30px;max-width:1100px;margin:0 auto;">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px;max-width:1100px;margin:0 auto 50px auto;">
         <div class="reveal" style="text-align:center;">
             <img src="screenshots/05-solo-pilot.png" alt="Solo Pilot" style="width:100%;border-radius:12px;border:1px solid rgba(201,168,76,0.25);box-shadow:0 8px 40px rgba(0,0,0,0.4);">
             <p style="margin-top:14px;font-size:13px;color:var(--text-muted);">Solo Pilot — Instant Post to All 5 Platforms in One Click</p>
