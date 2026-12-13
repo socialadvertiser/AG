@@ -1880,6 +1880,14 @@
                 btn.disabled = false;
             }
         }
+        function copyPay(id, btn) {
+            const txt = document.getElementById(id).textContent.trim();
+            navigator.clipboard.writeText(txt).then(() => {
+                const old = btn.textContent;
+                btn.textContent = 'Copied ✓';
+                setTimeout(() => { btn.textContent = old; }, 1500);
+            });
+        }
         function copyKey() {
             const key = document.getElementById('lkey').textContent.trim();
             navigator.clipboard.writeText(key).then(() => alert('License key copied!'));
