@@ -1330,18 +1330,30 @@
                     <li>Continuous silent updates</li>
                     <li>Priority support</li>
                 </ul>
-                <p style="font-family:'DM Mono',monospace;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;text-align:center;margin-bottom:16px;">Choose how to pay — $20 / month</p>
+                <h3 style="font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:400;text-align:center;margin-bottom:6px;">Subscribe</h3>
+                <p style="font-family:'DM Mono',monospace;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;text-align:center;margin-bottom:20px;">Choose how to pay — $20 / month</p>
 
                 <a href="https://socialadvertiser.gumroad.com/l/iabko?wanted=true" target="_blank" rel="noopener" class="btn-primary" style="display:block;width:100%;text-align:center;">💳 Pay by Debit / Credit Card</a>
                 <p style="font-size:11px;text-align:center;margin:6px 0 18px;">Secure checkout via Gumroad</p>
 
-                <a href="https://wa.me/923136015945?text=Hi%2C%20I%20want%20to%20subscribe%20to%20Social%20Advertiser%20(%2420%2Fmonth).%20I%20will%20pay%20via%20NayaPay%20%2F%20SadaPay" target="_blank" rel="noopener" class="btn-trial" style="display:block;width:100%;text-align:center;">📱 Pay by NayaPay / SadaPay</a>
-                <p style="font-size:11px;text-align:center;margin:6px 0 18px;">Pakistan — account details shared on WhatsApp</p>
+                <div style="padding:16px;border:1px solid rgba(201,168,76,0.4);border-radius:8px;text-align:center;margin-bottom:12px;background:var(--gold-dim);">
+                    <p style="font-weight:500;font-size:14px;margin-bottom:4px;">📱 NayaPay / SadaPay (Pakistan)</p>
+                    <p style="font-size:11px;margin-bottom:10px;">Send your payment to this number:</p>
+                    <div style="display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;">
+                        <code id="payNum" style="font-size:15px;color:#003049;font-weight:600;">+923166270675</code>
+                        <button type="button" onclick="copyPay('payNum', this)" style="padding:6px 14px;background:var(--gold);border:none;border-radius:4px;color:#000;font-size:11px;cursor:pointer;">Copy</button>
+                    </div>
+                </div>
 
-                <a href="https://wa.me/923136015945?text=Hi%2C%20I%20want%20to%20subscribe%20to%20Social%20Advertiser%20(%2420%2Fmonth).%20I%20will%20pay%20via%20Binance%20USDT%20(TRC20)" target="_blank" rel="noopener" class="btn-trial" style="display:block;width:100%;text-align:center;">₿ Pay by Binance USDT (TRC-20)</a>
-                <p style="font-size:11px;text-align:center;margin:6px 0 18px;">Wallet address shared on WhatsApp</p>
+                <div style="padding:16px;border:1px solid rgba(201,168,76,0.4);border-radius:8px;text-align:center;margin-bottom:12px;background:var(--gold-dim);">
+                    <p style="font-weight:500;font-size:14px;margin-bottom:4px;">₿ Binance USDT (TRC-20)</p>
+                    <p style="font-size:11px;margin-bottom:10px;">Send on the TRC-20 (TRON) network only — other networks may lose your funds.</p>
+                    <code id="payAddr" style="display:block;font-size:12px;color:#003049;font-weight:600;word-break:break-all;margin-bottom:10px;">TRqXdKVAjxxYw3rR9h1QgvK9w2yxLDqZ38</code>
+                    <button type="button" onclick="copyPay('payAddr', this)" style="padding:6px 14px;background:var(--gold);border:none;border-radius:4px;color:#000;font-size:11px;cursor:pointer;">Copy Address</button>
+                </div>
 
-                <p style="font-size:11px;text-align:center;margin-bottom:6px;">After payment, send your transaction ID on WhatsApp — your license is activated within a few hours.</p>
+                <p style="font-size:12px;text-align:center;margin:18px 0 10px;">After payment, send your transaction ID or screenshot on WhatsApp — your license is activated within a few hours.</p>
+                <a href="https://wa.me/923136015945?text=Hi%2C%20I%20have%20paid%20for%20Social%20Advertiser%20(%2420%2Fmonth).%20Sending%20my%20payment%20proof." target="_blank" rel="noopener" class="btn-trial" style="display:block;width:100%;text-align:center;">✅ Send Payment Proof on WhatsApp</a>
                 <p class="pricing-note">No annual commitment. No hidden fees. Cancel whenever you wish.</p>
                 <div style="margin-top:20px;padding:14px;background:var(--gold-dim);border:1px solid rgba(201,168,76,0.3);border-radius:8px;text-align:center;">
                     <p style="font-size:12px;color:var(--gold);">🎯 Not sure yet? <button onclick="showTrialModal()" style="background:none;border:none;color:var(--gold);text-decoration:underline;cursor:pointer;font-size:12px;font-family:'DM Sans',sans-serif;">Try free for 1 day</button> — no payment required</p>
