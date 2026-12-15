@@ -1,241 +1,385 @@
-# 🚀 Social Advertiser — AI-Powered Social Media Automation Tool
+# 🚀 Social Advertiser
 
-<div align="center">
+**AI-powered social media automation for Windows — create content, schedule it and post to 5 platforms from one desktop app.**
 
-![Social Advertiser](https://socialadvertiser.github.io/AG/favicon.ico)
-
-**The All-in-One Desktop Tool for Automated Social Media Marketing**
-
-[![Download](https://img.shields.io/badge/⬇️%20Download-v1.0.1-gold?style=for-the-badge)](https://github.com/socialadvertiser/AG/releases/download/v1.0.1/SocialAdvertiser_Setup_v1.0.1.exe)
-[![Website](https://img.shields.io/badge/🌐%20Website-Visit-blue?style=for-the-badge)](https://socialadvertiser.github.io/AG/)
-[![License](https://img.shields.io/badge/💳%20Price-$20%2Fmonth-green?style=for-the-badge)](#pricing)
-[![Trial](https://img.shields.io/badge/🎯%20Free%20Trial-1%20Day-orange?style=for-the-badge)](#free-trial)
+[⬇️ Download for Windows](https://github.com/socialadvertiser/AG/releases/download/v1.0.1/SocialAdvertiser_Setup_v1.0.1.exe) ·
+[🌐 Website](https://socialadvertiser.github.io/AG/) ·
+[🎯 Free Trial](#-free-trial) ·
+[💰 Pricing](#-pricing) ·
+[🎬 Demo Video](https://youtu.be/16RFKZJkzHU)
 
 ---
 
-*Post on 5 platforms with ONE click. Create AI videos & images. Run on Auto Pilot.*
+## 📑 Table of Contents
 
-</div>
+1. [Overview](#-overview)
+2. [Screenshots](#-screenshots)
+3. [Features](#-features)
+4. [How It Works](#-how-it-works)
+5. [Solo Pilot vs Multi Auto Pilot](#-solo-pilot-vs-multi-auto-pilot)
+6. [Pricing](#-pricing)
+7. [How to Subscribe](#-how-to-subscribe)
+8. [Installation](#-installation)
+9. [Free Trial](#-free-trial)
+10. [AI Content Factory — Usage Guide](#-ai-content-factory--usage-guide)
+11. [Security & Privacy](#-security--privacy)
+12. [Good to Know](#-good-to-know)
+13. [FAQ](#-faq)
+14. [Auto-Update](#-auto-update)
+15. [Support & Contact](#-support--contact)
+16. [Legal](#-legal)
 
 ---
 
-## 📸 Preview
+## 📖 Overview
 
-<div align="center">
+Social Advertiser is a **Windows desktop application** that helps you create marketing content with AI and publish it automatically across **Facebook, X (Twitter), Instagram, LinkedIn and Pinterest**.
 
-| Main Interface | AI Content Factory | Multi Auto Pilot |
-|---|---|---|
-| Campaign Manager | AI Image & Video | Scheduled Posting |
+With it you can:
 
-</div>
+- 🤖 **Generate** marketing images and videos with AI — from a text prompt or from your own product photo.
+- 📝 **Create one campaign** (caption, link, image or video) and publish it to all 5 platforms.
+- ⏱️ **Automate** posting at the interval you choose, using **Solo Pilot** or **Multi Auto Pilot**.
+
+**Built for:** freelancers, social media managers, small agencies, shop owners and business owners who want to save time on repetitive posting.
+
+Social Advertiser runs on **your own PC** and posts through **your own Chrome browser sessions**, so you do not need to set up any social platform API keys.
+
+> **Note:** Social Advertiser creates and schedules organic social media posts. It is not a paid-ads / ad-budget management tool.
+
+---
+
+## 📸 Screenshots
+
+### Main Dashboard
+Campaign mode, AI bar, five platform rows, saved campaigns and Solo / Multi Pilot controls.
+
+<img src="screenshots/01-dashboard.png" alt="Social Advertiser main dashboard" width="900">
+
+### One-time Social Account Login
+Log in to each platform once. Your sessions stay on your own PC.
+
+<img src="screenshots/02-login.png" alt="Social accounts login window" width="700">
+
+### AI Content Factory
+Describe what you want, choose video or image, and press Generate.
+
+<img src="screenshots/03-ai-generate.png" alt="AI generate bar" width="900">
+
+### Campaign & Schedule
+Name your campaign, pick an interval, then Save.
+
+<img src="screenshots/04-schedule.png" alt="Campaign name and schedule interval" width="900">
+
+### Solo Pilot
+Load one saved campaign and run it on its schedule.
+
+<img src="screenshots/05-solo-pilot.png" alt="Solo Pilot" width="900">
+
+### Multi Auto Pilot
+Run all saved campaigns automatically, one by one.
+
+<img src="screenshots/06-multi-pilot.png" alt="Multi Auto Pilot" width="900">
+
+### Sample AI Product Poster
+Created with Social Advertiser from a single product photo.
+
+<img src="screenshots/07-sample-poster.png" alt="AI generated product poster" width="500">
+
+### In-App Payment Screen
+Choose a payment method and submit your Transaction ID inside the app.
+
+<img src="screenshots/08-payment-screen.png" alt="In-app payment screen" width="800">
 
 ---
 
 ## ✨ Features
 
 ### 🤖 AI Content Factory
-- **AI Image Generation** — Write a prompt → Professional marketing image ready in seconds
-- **AI Video Generation** — 16-second videos with music, transitions & text overlays
-- **Smart Prompt Enhancement** — AI automatically improves your prompt for better results
-- **Image Upload + AI** — Upload your product image → AI creates a stunning poster
-- **200 AI Images + 60 AI Videos per month** (paid plan)
 
-### 🚀 Multi Auto Pilot
-- Post on **all 5 platforms simultaneously** — fully automated
-- Set custom time intervals: **15, 30, 45 minutes or hourly**
-- Run **700+ posts per day** — completely hands-free
-- Live posting preview — watch every post happen on your screen
-
-### 🎯 Solo Pilot
-- Select any saved campaign and run it manually
-- Perfect for **one-time or scheduled single posts**
-- Full control over timing and content
-
-### 📱 5 Platforms Supported
-| Platform | Status |
+| Capability | What it does |
 |---|---|
-| 📘 Facebook | ✅ Full Support |
-| 🐦 X / Twitter | ✅ Full Support |
-| 📸 Instagram | ✅ Full Support |
-| 💼 LinkedIn | ✅ Full Support |
-| 📌 Pinterest | ✅ Full Support |
+| **Text → Image** | Write a prompt and get a marketing image attached to your campaign. |
+| **Text → Video** | AI turns your prompt into a scene-by-scene story, generates the scenes, and builds an MP4 with music and text captions. |
+| **Product Photo → Video Ad** | Upload your product photo (the **+** button), write your offer in the prompt. The product is cut out from its background and placed into AI-generated scenes, so your **real product** appears in the ad. If you mention a price and discount in your prompt, they appear on the closing scenes. |
+| **Software Screenshot → Video** | Upload an app or software screenshot and the AI builds a video that highlights parts of your interface. |
+| **Caption Pilot** | Write one caption — AI rewrites it in the right style for each of the 5 platforms. |
+| **Auto Hashtag** | AI adds suitable hashtags for each platform automatically. |
 
-### 💾 Campaign Management
-- Save unlimited campaigns with any name
-- Attach **images, videos, links & captions** per platform
-- Reuse campaigns anytime — edit, update, delete
-- Secure local storage — your data stays on your PC
+Everything generated is attached to your campaign automatically — no manual file selection.
 
-### 🔒 Security & Privacy
-- Login & Logout your social accounts anytime
-- **No passwords stored on any server**
-- Selenium-powered automation — works exactly like a human
-- Chrome-based — uses your own browser profiles
+### 📝 Campaign Management
 
----
+- Choose **Campaign Mode**: *Image/Link* or *Video/Link*.
+- Add a link or caption for each platform, and choose a thumbnail with **Choose Thumb**.
+- Give the campaign a **name** and a **schedule interval**, then press **Save**.
+- Available intervals: **15 min, 30 min, 45 min, 1 hour, 2 hours, 6 hours, 12 hours, 24 hours**.
+- Buttons: **Save**, **Update**, **Clear** (editor) and **Load**, **Delete** (saved campaigns list).
+- Save as many campaigns as you need and reuse them any time.
 
-## 🎬 Demo Video
+### 🎯 Solo Pilot — one campaign, on repeat
 
-<div align="center">
+1. Select one campaign in **Saved Campaigns**.
+2. Press **Load**.
+3. Press **Start Solo Pilot**.
 
-[![Watch Demo](https://img.shields.io/badge/▶️%20Watch%20Demo-YouTube-red?style=for-the-badge)](https://youtu.be/16RFKZJkzHU)
+That single campaign is posted to your selected platforms and repeats at the interval you saved with it. Press **Stop Solo Pilot** to stop.
 
-</div>
+### 🚀 Multi Auto Pilot — all campaigns, automatically
 
----
+Press **Multi Auto Pilot**. You do **not** need to select or load anything.
 
-## 💰 Pricing
+All your saved campaigns run **one by one**, each following its own saved schedule interval. A **status panel** and a timestamped **activity log** show what is happening in real time. Press **Stop Auto Pilot** to stop.
 
-<div align="center">
+### 📱 Supported Platforms
 
-| Plan | Price | Features |
-|---|---|---|
-| 🎯 **Free Trial** | $0 | 1 Day • 2 AI Videos • 5 AI Images • All platforms |
-| 💎 **Premium** | **$20/month** | 100 AI Videos • 500 AI Images • Unlimited posts • All features |
-
-</div>
-
----
-
-## 💳 Payment Methods
-
-| Method | Details |
+| Platform | Supported |
 |---|---|
-| 💳 Credit/Debit Card | [Pay via Gumroad](https://socialadvertiser.gumroad.com) — Visa, Mastercard accepted |
-| 🔶 Binance USDT (TRC20) | `TRqXdKVAjxxYw3rR9h1QgvK9w2yxLDqZ38` |
-| 📱 Pakistani Apps | NayaPay / SadaPay /  → **+923166270675** |
+| Facebook | ✅ |
+| X (Twitter) | ✅ |
+| Instagram | ✅ |
+| LinkedIn | ✅ |
+| Pinterest | ✅ |
 
----
+### 🔑 Social Account Login
 
-## ⬇️ Installation
-
-### System Requirements
-- **OS:** Windows 10 / 11 (64-bit)
-- **RAM:** 4GB minimum
-- **Storage:** 500MB free space
-- **Internet:** Required for posting & AI features
-- **Chrome:** Latest version recommended
-
-### Steps
-
-1. **Download** the installer from [Releases](https://github.com/socialadvertiser/AG/releases)
-2. **Run** `SocialAdvertiser_Setup_v1.0.1.exe`
-3. **Install** — follow the setup wizard
-4. **Launch** Social Advertiser from your Desktop
-5. **Register** — get your free 1-day trial instantly!
-
----
-
-## 🎯 Free Trial
-
-> **No credit card required!**
-
-1. Download and install the software
-2. Click **Register** on the login screen
-3. Fill in your details — trial activates **instantly**
-4. Enjoy **1 full day** of access including:
-   - All 5 platforms
-   - 2 AI Videos + 5 AI Images
-   - Unlimited campaigns & posts
+- Press **Login Social Accounts** and log in to each platform once through Chrome.
+- After a successful login, close the Chrome window — the profile folder keeps your session.
+- **Logout Social Accounts** removes your saved sessions at any time.
+- Login is required once before any automation task can start.
 
 ---
 
 ## 🛠️ How It Works
 
 ```
-1. Register / Login
+1. Download & install the app
         ↓
-2. Create a Campaign
-   (Add caption, image/video, link per platform)
+2. Register (or start your free trial)
         ↓
-3. Choose Mode:
-   • Solo Pilot    → Run once manually
-   • Multi Pilot   → Run all campaigns on schedule
-   • AI Factory    → Generate content with AI first
+3. Log in to your social accounts once
         ↓
-4. Watch it post automatically on all platforms!
+4. Create a campaign
+   (caption / link / image / video — or generate it with AI)
+        ↓
+5. Choose a schedule interval and Save
+        ↓
+6. Run it
+   • Solo Pilot        → one loaded campaign, repeated on schedule
+   • Multi Auto Pilot  → all saved campaigns, one by one
 ```
 
 ---
 
-## 🤖 AI Content Factory — How to Use
+## 🆚 Solo Pilot vs Multi Auto Pilot
 
-```
-Option A — Image Only:
-Write prompt → Click Generate → AI image ready → Auto-attached to campaign
+| | **Solo Pilot** | **Multi Auto Pilot** |
+|---|---|---|
+| Campaigns used | One selected campaign | All saved campaigns |
+| Select & Load first? | Yes | No |
+| Schedule | Campaign's saved interval | Each campaign's own saved interval |
+| Best for | Promoting one product or post on repeat | Running your whole content plan hands-free |
+| Stop with | Stop Solo Pilot | Stop Auto Pilot |
 
-Option B — Video:
-Write prompt → Click Generate → AI creates 8 frames → 
-MoviePy renders 16-sec video with music → Auto-attached
+---
 
-Option C — Image Upload + Prompt:
-Upload your product image → Write instruction →
-AI analyzes image → Creates professional marketing poster
-```
+## 💰 Pricing
+
+| | 🎯 Free Trial | 💎 Premium |
+|---|---|---|
+| **Price** | $0 | **$20 / month** |
+| **Duration** | 1 day | Monthly |
+| **AI Videos** | 2 | 100 per month |
+| **AI Images** | 5 | 500 per month |
+| **Platforms** | All 5 | All 5 |
+| **Solo & Multi Auto Pilot** | ✅ | ✅ |
+| **Campaigns & auto-posting** | Unlimited | Unlimited |
+
+- AI limits reset every month.
+- No annual commitment. See the [Refund Policy](https://socialadvertiser.github.io/AG/) (footer link on the website) before subscribing.
+
+---
+
+## 💳 How to Subscribe
+
+Subscriptions are activated **inside the app**:
+
+1. **Install** the app and **register** your account.
+2. Open the **Choose Payment Method** screen in the app.
+3. **Pay** with one of the accepted methods:
+   - 💳 Credit / Debit Card (Visa, Mastercard) — via Gumroad
+   - ₿ Binance USDT (TRC-20)
+   - 📱 NayaPay / SadaPay (Pakistan)
+
+   The payment details are shown on the app's payment screen.
+4. After paying, enter your **Transaction ID** and press **I Paid via…**
+   (for card payments, enter your **Gumroad Order ID**).
+5. Your payment is **verified manually** and your subscription is activated for **1 month** — usually within a few hours.
+
+Need help? Message us on [WhatsApp](https://wa.me/923136015945).
+
+---
+
+## ⬇️ Installation
+
+### System Requirements
+
+| | |
+|---|---|
+| **OS** | Windows 10 / 11 (64-bit) |
+| **RAM** | 4 GB minimum |
+| **Storage** | 500 MB free space |
+| **Internet** | Required for posting and AI features |
+| **Browser** | Google Chrome (latest version recommended) |
+| **Download size** | ≈ 291 MB |
+
+### Steps
+
+1. Download the installer from [Releases](https://github.com/socialadvertiser/AG/releases) (current version: **v1.0.1**).
+2. Run `SocialAdvertiser_Setup_v1.0.1.exe` and follow the setup wizard.
+3. Launch **Social Advertiser** from your Desktop.
+4. **Register** — your free 1-day trial starts right away.
+
+---
+
+## 🎯 Free Trial
+
+**No credit card required.**
+
+1. Download and install the software.
+2. Click **Register** on the login screen, or start a trial from the [website](https://socialadvertiser.github.io/AG/) to get a license key.
+3. Fill in your details — the trial activates instantly.
+
+Your trial includes **1 full day** of access:
+
+- All 5 platforms
+- Solo Pilot and Multi Auto Pilot
+- 2 AI videos + 5 AI images
+- Unlimited campaigns
+
+When the trial ends, the app shows the payment screen — subscribe for **$20/month** to continue.
+
+---
+
+## 🤖 AI Content Factory — Usage Guide
+
+### Option A — Image
+
+Write a prompt → choose **image** → press **Generate** → the image is attached to your campaign.
+
+### Option B — Video
+
+Write a prompt → choose **video** → press **Generate** → AI builds a scene-by-scene video with music and captions → it is attached to your campaign.
+
+### Option C — Product photo + prompt
+
+Press **+** and upload your product photo → write your instruction (product, offer, price, discount) → press **Generate** → AI creates the ad using your real product.
+
+**Tips for best results**
+
+- Use a clear, well-lit product photo.
+- Mention the price and discount in your prompt if you want them shown on the closing scenes.
+- The more detail you give about style, colors and mood, the better the result.
+
+**Example prompts**
+
+- *Video:* "Show 3 benefits of green tea with a dark luxury background, gold accents and elegant text."
+- *Image:* "Ramadan Mubarak post, Islamic geometric pattern, green and gold colors, mosque silhouette at night."
+- *Image:* "Shoe sale 50% off, red and white bold colors, energetic and exciting style."
+
+**Monthly AI limits:** Free trial — 2 videos + 5 images. Premium — 100 videos + 500 images. The counters (for example `Vid: 1/100  Img: 0/500`) are shown next to the Generate button.
+
+---
+
+## 🔒 Security & Privacy
+
+**Stored on your PC only**
+- Your social media login sessions (Chrome profile folder).
+- Your campaigns and their media.
+
+**Never stored on our servers**
+- Your social media passwords or login credentials.
+- Your social media posts or campaign content.
+- Card or bank account numbers.
+
+**Sent to our server and AI providers (AI features only)**
+- When you press **Generate**, your prompt and any product image you upload are processed by our server and our AI providers — **OpenAI** (text and image analysis) and **Together AI** (image generation) — to create your content.
+
+**Account data on our server**
+- Username, email, license key, subscription status, monthly AI usage count and payment Transaction IDs.
+
+Read the full [Privacy Policy](https://socialadvertiser.github.io/AG/) (footer link on the website).
+
+---
+
+## ⚠️ Good to Know
+
+- **Your PC must be on.** Social Advertiser runs locally, so the app and your PC must be running for scheduled posts to go out.
+- **Chrome-based automation.** Posts are made through your own Chrome sessions. Each platform's own rules and account policies still apply — use a sensible posting frequency.
+- **Windows only** for now.
+- **Internet required** for posting and AI features.
+
+---
+
+## ❓ FAQ
+
+**Does it work on Mac or Linux?**
+Currently Windows only.
+
+**Do I need to keep my PC on for auto-posting?**
+Yes. Keep the app running for scheduled posts.
+
+**Is my social media password safe?**
+Yes. Your login sessions are stored only on your PC; passwords are never stored on our servers.
+
+**What data goes to your server?**
+Account details, license and subscription status, AI usage counts and payment Transaction IDs. AI prompts and uploaded product images are processed by our server and our AI providers when you use AI features.
+
+**What happens after my trial ends?**
+The app shows the payment screen. Subscribe for $20/month to continue.
+
+**How do I pay, and how long does activation take?**
+Pay by card (Gumroad), Binance USDT (TRC-20) or NayaPay / SadaPay, then submit your Transaction ID in the app. Activation is manual and usually takes a few hours.
+
+**Does it support video posts?**
+Yes — attach your own videos or generate AI videos automatically.
+
+**Which AI services are used?**
+OpenAI for text and product-image analysis, and Together AI for image generation.
+
+---
+
+## 🔄 Auto-Update
+
+Social Advertiser includes a built-in update system:
+
+- Checks for updates when you launch the app.
+- Shows a popup when a new version is available.
+- One-click download and install — no manual reinstall needed.
 
 ---
 
 ## 📞 Support & Contact
-
-<div align="center">
 
 | Channel | Contact |
 |---|---|
 | 🌐 Website | [socialadvertiser.github.io/AG](https://socialadvertiser.github.io/AG/) |
 | 💬 WhatsApp | [+92 313 6015945](https://wa.me/923136015945) |
 | 📧 Email | socialadvertiser01@gmail.com |
-| 📺 YouTube | [Watch Demo](https://youtu.be/16RFKZJkzHU) |
+| 📺 Demo video | [Watch on YouTube](https://youtu.be/16RFKZJkzHU) |
 
-</div>
-
----
-
-## ❓ FAQ
-
-**Q: Does it work on Mac or Linux?**
-> Currently Windows only. Mac/Linux support planned for v2.0.
-
-**Q: Do I need to keep my PC on for auto-posting?**
-> Yes — the software runs locally on your PC. Keep it running for scheduled posts.
-
-**Q: Is my social media password safe?**
-> Yes — credentials are stored locally on your PC only. Nothing is sent to our servers.
-
-**Q: Can I use it for multiple social media accounts?**
-> Yes — you can manage multiple accounts per platform.
-
-**Q: What happens after my trial expires?**
-> You'll see the payment screen. Subscribe for $20/month to continue.
-
-**Q: Does it support video posts?**
-> Yes — you can attach videos manually or generate AI videos automatically.
-
----
-
-## 🔄 Auto-Update System
-
-Social Advertiser includes a built-in auto-update system:
-- Checks for updates on every launch
-- Shows popup when new version is available
-- One-click download and install
-- No manual reinstallation needed
+Founder: **Ansar Abbas** — developer and digital marketer, Pakistan.
 
 ---
 
 ## 📜 Legal
 
-- [Privacy Policy](https://socialadvertiser.github.io/AG/#privacy)
-- [Refund Policy](https://socialadvertiser.github.io/AG/#refund)
-- © 2025 Social Advertiser. All rights reserved.
+Our **Privacy Policy** and **Refund Policy** are available from the footer of the [website](https://socialadvertiser.github.io/AG/).
+
+© 2026 Social Advertiser. All rights reserved.
 
 ---
 
-<div align="center">
+⭐ If you find Social Advertiser useful, please star this repository!
 
-**⭐ If you find Social Advertiser useful, please star this repository!**
-
-[![Download Now](https://img.shields.io/badge/⬇️%20Download%20Now-Free%20Trial-gold?style=for-the-badge)](https://github.com/socialadvertiser/AG/releases/download/v1.0.1/SocialAdvertiser_Setup_v1.0.1.exe)
-
-*Stop wasting time. Start growing your brand automatically with Social Advertiser!* 🚀
-
-</div>
+[⬇️ Download Now](https://github.com/socialadvertiser/AG/releases/download/v1.0.1/SocialAdvertiser_Setup_v1.0.1.exe)
