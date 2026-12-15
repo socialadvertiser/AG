@@ -1,3 +1,23 @@
+
+
+<div align="center">
+
+![Social Advertiser](https://socialadvertiser.github.io/AG/favicon.ico)
+
+**The All-in-One Desktop Tool for Automated Social Media Marketing**
+
+[![Download](https://img.shields.io/badge/⬇️%20Download-v1.0.1-gold?style=for-the-badge)](https://github.com/socialadvertiser/AG/releases/download/v1.0.1/SocialAdvertiser_Setup_v1.0.1.exe)
+[![Website](https://img.shields.io/badge/🌐%20Website-Visit-blue?style=for-the-badge)](https://socialadvertiser.github.io/AG/)
+[![License](https://img.shields.io/badge/💳%20Price-$20%2Fmonth-green?style=for-the-badge)](#pricing)
+[![Trial](https://img.shields.io/badge/🎯%20Free%20Trial-1%20Day-orange?style=for-the-badge)](#free-trial)
+
+---
+
+*Post on 5 platforms with ONE click. Create AI videos & images. Run on Auto Pilot.*
+
+</div>
+
+---
 # 🚀 Social Advertiser
 
 **AI-powered social media automation for Windows — create content, schedule it and post to 5 platforms from one desktop app.**
